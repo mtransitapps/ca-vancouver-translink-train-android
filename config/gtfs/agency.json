@@ -2,6 +2,13 @@
     "original_route_type_id": 1,
     "original_route_type_id_comment": "classified as subway instead of light rail",
     "target_route_type_id": 0,
+    "other_known_route_type_ids": [
+        0,
+        1,
+        3,
+        4
+    ],
+    "other_known_route_type_ids_comment": "Bus & Ferry agency module(s) released",
     "default_color": "0761A5",
     "default_color_comment": "BLUE (merge)",
     "default_route_color_enabled": true,
